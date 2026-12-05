@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "test": "tsc && node --test 'test/**/*.test.ts'",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "wrangler": "4.171.0"
+  }
+}
