@@ -3,7 +3,7 @@ const ORG_URL = "https://github.com/scoutbin";
 const RAW_URL = "https://raw.githubusercontent.com/scoutbin";
 const POWERSHELL = /PowerShell\//;
 
-export function resolve(path: string, userAgent: string): string | null {
+function resolve(path: string, userAgent: string): string | null {
   if (path === "/") return ORG_URL;
   const tool = path.slice(1);
   if (!TOOLS.has(tool)) return null;
